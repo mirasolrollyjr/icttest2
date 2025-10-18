@@ -1,0 +1,177 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+
+@keyframes fadeIn{
+  to{
+    opacity: 1;
+  }
+}
+
+body {
+background:#f5f7fa;
+color: #333;
+line-height: 1.6;
+opacity:0;
+animation: fadeIn 0.5s ease forwards;
+}
+
+header{
+ background: linear-gradient(135deg, #6c63FF, #48C6EF);   
+ color:white;
+ padding: 2rem 0;
+ text-align: center;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+   header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+ nav {
+      margin-top: 1.2rem;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+      transition: transform 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #FFD369;
+      transform:scale(1.4)
+      
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #4a4a8c;
+      margin-bottom: 1rem;
+      border-left: 5px solid #6C63FF;
+      padding-left: 10px;
+    }
+
+.about{
+text-align: none;
+}
+.about img {
+    width: 150px;
+    height: 150px;
+border-radius: 50%;
+margin-bottom: 1.2rem ;
+margin-right: 15rem;
+box-shadow: 0 4px 15px rbga(0,0,0,0.1);
+float: right;
+}
+
+
+section {
+  max-width: 1000px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  color: #6C63FF;
+  border-bottom: 3px solid #6C63FF;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+
+.photo-gallery img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.photo-gallery img:hover {
+  transform: scale(2.05);
+}
+
+
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  background: #eee;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+/* ICT STUFF */
+pre, code {
+  background-color: #2e2e2e;  
+  color: #f8f8f2;            
+  font-family: "Fira Code", monospace;
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 15px;
+  line-height: 1.6;
+  overflow-x: auto;           
+}
+
+pre {
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border: 1px solid #444;
+}
+
+.projects{
+    display: grid;
+    grid-template-columns: repeat(autofit,minmax(250px,1fr));
+    gap:20px;
+
+}
+
+.project-card{background:white;
+border-radius: 12px;
+padding: 20px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+
+  }
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.lesson img {
+  width: 900px;
+  height: 200px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+ 
+.lesson img:hover {
+  transform: scale(1.05);
+}
